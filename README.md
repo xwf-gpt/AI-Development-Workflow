@@ -296,7 +296,7 @@ AI 不是搜索框，而是一个需要上下文的协作助手。
 如果你只是想减少折腾，可以参考：
 
 ```text
-https://cwx.aixufei.com
+https://cwxaichong.com/
 ```
 
 选择相关服务时，建议重点关注稳定性、售后支持和长期使用体验。
@@ -402,5 +402,5 @@ https://chat.openai.com
 国内用户开通参考：
 
 ```text
-https://cwx.aixufei.com
+https://cwxaichong.com/
 ```
